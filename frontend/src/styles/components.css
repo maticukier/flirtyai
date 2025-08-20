@@ -1,0 +1,102 @@
+/* src/styles/components.css */
+@layer components {
+  /* Botones */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium transition;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+  .btn-primary {
+    @apply text-white;
+    background: var(--primary);
+  }
+  .btn-primary:hover {
+    background: var(--primary-600);
+  }
+  .btn-ghost {
+    @apply text-sm;
+    color: var(--text-muted);
+    background: transparent;
+  }
+  .btn-ghost:hover {
+    background: var(--muted);
+  }
+
+  /* Inputs */
+  .input {
+    @apply w-full px-4 py-2 text-sm outline-none;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  .input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px var(--primary-50);
+  }
+
+  /* Badges (niveles) */
+  .badge {
+    @apply inline-flex items-center px-2 py-1 text-xs font-medium rounded-full;
+    background: var(--muted);
+    color: var(--text-muted);
+  }
+  .badge-success { background: #ecfdf5; color: #065f46; }
+  .badge-warning { background: #fffbeb; color: #92400e; }
+  .badge-danger  { background: #fef2f2; color: #991b1b; }
+
+  /* Barra de progreso relación (simple) */
+  .progress {
+    @apply w-full h-2 rounded-full overflow-hidden;
+    background: var(--muted);
+  }
+  .progress__bar {
+    @apply h-full;
+    background: var(--primary);
+    transition: width 200ms ease;
+  }
+
+  /* Chat bubbles */
+  .chat {
+    @apply grid gap-3;
+  }
+  .bubble {
+    @apply relative max-w-[85%] px-4 py-2 text-sm leading-relaxed;
+    border-radius: var(--radius);
+    background: var(--muted);
+  }
+  .bubble--user {
+    @apply ml-auto;
+    background: var(--primary);
+    color: white;
+  }
+  .bubble--ai {
+    @apply mr-auto;
+    background: white;
+    border: 1px solid var(--border);
+  }
+
+  /* Header / Footer Chat */
+  .chat-header {
+    @apply flex items-center justify-between p-4 sticky top-0 z-10;
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    border-top-left-radius: var(--radius);
+    border-top-right-radius: var(--radius);
+  }
+  .chat-footer {
+    @apply flex items-center gap-2 p-3 sticky bottom-0 z-10;
+    background: var(--card);
+    border-top: 1px solid var(--border);
+    border-bottom-left-radius: var(--radius);
+    border-bottom-right-radius: var(--radius);
+  }
+
+  /* Avatares */
+  .avatar {
+    @apply inline-flex items-center justify-center rounded-full shrink-0;
+    width: 36px; height: 36px;
+    background: var(--muted);
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+}

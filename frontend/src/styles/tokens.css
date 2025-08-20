@@ -1,0 +1,28 @@
+/* src/styles/tokens.css */
+:root {
+  /* Colores base (light) */
+  --bg: #f8fafc;              /* slate-50 */
+  --card: #ffffff;            /* white */
+  --muted: #f1f5f9;           /* slate-100 */
+  --border: #e2e8f0;          /* slate-200 */
+
+  --text: #0f172a;            /* slate-900 */
+  --text-muted: #475569;      /* slate-600 */
+
+  --primary: #3b82f6;         /* blue-500 */
+  --primary-600: #2563eb;     /* hover */
+  --primary-50: #eff6ff;
+
+  --success: #10b981;         /* emerald-500 */
+  --warning: #f59e0b;         /* amber-500 */
+  --danger: #ef4444;          /* red-500 */
+
+  /* Tipografía y radios */
+  --radius: 1rem;             /* 16px */
+  --radius-sm: 0.625rem;      /* 10px */
+  --radius-lg: 1.25rem;       /* 20px */
+
+  /* Sombras suaves */
+  --shadow: 0 6px 20px rgba(0,0,0,0.06);
+  --shadow-sm: 0 3px 10px rgba(0,0,0,0.05);
+}

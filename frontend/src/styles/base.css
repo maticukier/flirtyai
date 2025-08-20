@@ -1,0 +1,36 @@
+/* src/styles/base.css */
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+
+  body {
+    @apply antialiased;
+    background: var(--bg);
+    color: var(--text);
+  }
+
+  /* Contenedor general tipo app */
+  .container-app {
+    @apply max-w-4xl mx-auto px-4;
+  }
+
+  /* Cards genéricas */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* Títulos */
+  .h1 {
+    @apply text-3xl font-semibold tracking-tight;
+  }
+  .h2 {
+    @apply text-xl font-semibold;
+  }
+  .muted {
+    color: var(--text-muted);
+  }
+}
